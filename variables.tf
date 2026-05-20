@@ -15,5 +15,5 @@ variable "bucket_name" {
 variable "github_org" {
   type        = string
   description = "GitHub organization or username"
-  default     = "hannahmneal" #Change to your github username
+  default     = "hannahmneal"
 }
