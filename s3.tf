@@ -3,8 +3,7 @@
 # -----------------------------
 resource "aws_s3_bucket" "frontend" {
   bucket = var.bucket_name
-  force_destroy = true # optional: allows deleting bucket even if it has objects
-
+  # force_destroy = true # optional: allows deleting bucket even if it has objects
   tags = {
     Name = "Rock of Ages Frontend Bucket"
   }

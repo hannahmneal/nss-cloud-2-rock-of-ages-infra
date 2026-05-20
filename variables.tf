@@ -9,4 +9,11 @@ variable "aws_region" {
 variable "bucket_name" {
   description = "Name of the S3 bucket (must be globally unique)"
   type        = string
+  default = "rock-of-ages-infra-s3-bucket-hrjmn"
+}
+
+variable "github_org" {
+  type        = string
+  description = "GitHub organization or username"
+  default     = "hannahmneal" #Change to your github username
 }
